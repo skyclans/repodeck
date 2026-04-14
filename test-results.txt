@@ -1,0 +1,34 @@
+
+ RUN  v4.1.4 /Users/yoonkim/projects/ai-content-repurposer-upload-a-podcast-episode-or-
+      Coverage enabled with v8
+
+ ❯ e2e/landing.spec.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  e2e/landing.spec.ts [ e2e/landing.spec.ts ]
+Error: Playwright Test did not expect test.describe() to be called here.
+Most common reasons include:
+- You are calling test.describe() in a configuration file.
+- You are calling test.describe() in a file that is imported by the configuration file.
+- You have two different versions of @playwright/test. This usually happens
+  when one of the dependencies in your package.json depends on @playwright/test.
+ ❯ TestTypeImpl._currentSuite node_modules/playwright/lib/common/testType.js:75:13
+ ❯ TestTypeImpl._describe node_modules/playwright/lib/common/testType.js:115:24
+ ❯ Function.describe node_modules/playwright/lib/transform/transform.js:275:12
+ ❯ e2e/landing.spec.ts:3:6
+      1| import { test, expect } from '@playwright/test'
+      2|
+      3| test.describe('Landing Page', () => {
+       |      ^
+      4|   test('should load landing page', async ({ page }) => {
+      5|     await page.goto('/')
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  4 passed (4)
+   Start at  11:25:54
+   Duration  1.51s (transform 28ms, setup 58ms, import 56ms, tests 92ms, environment 465ms)
+
